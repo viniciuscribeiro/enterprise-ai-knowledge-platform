@@ -1,0 +1,51 @@
+{
+  "dataset": "aurora-v1 synthetic; 3 documents, 6 labeled questions; lexical offline mode",
+  "scope": "In-process TestClient + SQLite; no semantic model or generated-answer quality measurement",
+  "python": "3.12.10",
+  "retrieval_recall_at_1": 1.0,
+  "expected_span_rate": 1.0,
+  "questions": [
+    {
+      "question": "Qual a antecedência mínima para solicitar férias?",
+      "expected_document": "Política de férias",
+      "top1_correct": true,
+      "expected_span_present": true
+    },
+    {
+      "question": "Qual o período padrão de férias?",
+      "expected_document": "Política de férias",
+      "top1_correct": true,
+      "expected_span_present": true
+    },
+    {
+      "question": "Por quanto tempo os backups são retidos?",
+      "expected_document": "Segurança da informação",
+      "top1_correct": true,
+      "expected_span_present": true
+    },
+    {
+      "question": "Qual prazo para reportar incidentes?",
+      "expected_document": "Segurança da informação",
+      "top1_correct": true,
+      "expected_span_present": true
+    },
+    {
+      "question": "Qual o limite de reembolso de despesas por dia?",
+      "expected_document": "Reembolso",
+      "top1_correct": true,
+      "expected_span_present": true
+    },
+    {
+      "question": "Qual prazo para solicitar reembolso após retorno?",
+      "expected_document": "Reembolso",
+      "top1_correct": true,
+      "expected_span_present": true
+    }
+  ],
+  "performance": {
+    "requests": 30,
+    "median_ms": 5.781,
+    "p95_ms": 6.11,
+    "throughput_requests_per_second": 172.516
+  }
+}

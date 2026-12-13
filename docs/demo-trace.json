@@ -1,0 +1,28 @@
+[
+  {
+    "title": "Create an isolated local demonstration workspace",
+    "facts": {
+      "Documents": 3,
+      "Data": "Three original synthetic corporate policies",
+      "Storage": "Organization-scoped SQLite",
+      "Identity": "Server-generated organization; session token omitted"
+    }
+  },
+  {
+    "title": "Retrieve evidence and build an extractive answer",
+    "facts": {
+      "Mode": "extractive",
+      "Citations returned": 3,
+      "Top document": "Política de férias · documento sintético",
+      "Source": "synthetic:aurora-v1"
+    }
+  },
+  {
+    "title": "Inspect the actual cited excerpt",
+    "facts": {
+      "Excerpt": "Colaboradores da empresa fictícia Aurora podem solicitar férias com antecedência mínima de 30 dias. O período padrão é de 30 dias corridos. A aprovação é responsabilidade do gestor direto. Este documento é sintético, criado exclusivamente para avaliação de busca.",
+      "Recorded latency ms": 4.97,
+      "Scope": "Offline lexical retrieval, not neural model inference"
+    }
+  }
+]

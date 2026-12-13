@@ -1,0 +1,10 @@
+
+> portfolio-ui@0.1.0 test:e2e
+> playwright test --list
+
+Listing tests:
+  [desktop-chromium] › knowledge.spec.ts:3:1 › synthetic corpus answers a question with visible source evidence
+  [desktop-chromium] › knowledge.spec.ts:28:1 › a separate demo session starts with an empty isolated corpus
+  [mobile-chromium] › knowledge.spec.ts:3:1 › synthetic corpus answers a question with visible source evidence
+  [mobile-chromium] › knowledge.spec.ts:28:1 › a separate demo session starts with an empty isolated corpus
+Total: 4 tests in 1 file
