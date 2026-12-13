@@ -8,9 +8,9 @@ test("synthetic corpus answers a question with visible source evidence", async (
   await page
     .getByRole("button", { name: /Carregar acervo de demonstração/ })
     .click();
-  await expect(
-    page.getByText("Três documentos sintéticos adicionados.", { exact: true }),
-  ).toBeVisible();
+  await expect(page.getByRole("status")).toContainText(
+    "Três documentos sintéticos adicionados.",
+  );
   await page
     .getByLabel("Sua pergunta", { exact: true })
     .fill("Qual é a antecedência mínima para solicitar férias?");
