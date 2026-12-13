@@ -1,6 +1,8 @@
 # Reproducible browser integration suite
 
-Status: **implemented, not executed locally**. These scenarios are scheduled in GitHub Actions after publication; no passing E2E result is claimed until the workflow actually runs. Existing API/unit tests and manual browser checks are separate evidence.
+Status: **executed and passed in GitHub Actions** on commit `0fa195f`. [Successful run](https://github.com/viniciuscribeiro/enterprise-ai-knowledge-platform/actions/runs/49058310170): 30 Python tests, production build, npm audit and all 4 Chromium E2E scenarios passed (two scenarios across desktop/mobile). These browser tests were executed on the CI runner, not locally.
+
+The first run exposed a test selector that expected the toast's exact text without its close-button text. The operation itself succeeded; the assertion now targets the accessible `status` region. The successful rerun verifies synthetic document ingestion, extractive answers with visible source evidence, isolated empty demo sessions and absence of horizontal document overflow. Saved captures: [desktop](screenshots/desktop.png) and [mobile](screenshots/mobile.png). Both were visually inspected; the desktop full-page screenshot preserves the sticky sidebar position after the test scrolled to the question form.
 
 The suite uses a real Chromium browser, compiled frontend and an actual Uvicorn backend. It does not mock backend responses or use paid services. Each repository has its own port and `data/e2e.sqlite3` database. The server is always started by Playwright (`reuseExistingServer: false`) so tests cannot silently reuse a user's running application. Stop another server on the repository's configured port before running.
 

@@ -4,5 +4,12 @@
   "Navegador": "Fluxo local inspecionado; detalhes em coordinator-review.md",
   "Dados": "Sintéticos / autorizados; limitações no README",
   "Hospedagem": "Apresentação estática; aplicação completa local",
-  "Custos contratados": "R$ 0"
+  "Custos contratados": "R$ 0",
+  "CI": "Aprovado: 30 testes Python, build, npm audit e 4 cenários E2E Chromium desktop/mobile",
+  "CI URL": "https://github.com/viniciuscribeiro/enterprise-ai-knowledge-platform/actions/runs/49058310170",
+  "CI commit": "0fa195f",
+  "Capturas CI": [
+    "screenshots/desktop.png",
+    "screenshots/mobile.png"
+  ]
 }
